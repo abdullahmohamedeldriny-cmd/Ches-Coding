@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="An interactive platform for learning programming and JavaScript for free using the logic and strategies of chess. Learn variables, functions, and iteration in a fun way.">
+    <meta name="KeyWords" content="learn programming, JavaScript, chess, learn coding with chess, ChessCoding, Vanilla JS">
+    <meta name="author" content="ChessCoding Team">
+    <meta property="og:title" content="ChessCoding | Learn Programming Through Chess">
+    <meta property="og:description" content="Make your first coding move on the interactive chessboard.">
+    <meta property="og:type" content="website">
+    <title>ChessCoding | Learn Programming Through Chess</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="logo">
+            <i class="fas fa-chess-knight"></i>
+            <span>ChessCoding</span>
+        </div>
+        <div class="score-board">
+            <span>Score: <strong id="Score-val"></strong></span>
+            <span>level: <strong id="level-num"></strong></span>
+        </div>
+    </header>
+
+    <main class="game-container">
+        <section class="instructions-panel">
+            <h1 id="level-title">Level 1: Variables</h1>
+            <p id="level-desc">The pawn in chess represents a "variable". Move the pawn from the starting square to the target square to store the value successfully.</p>
+            <div class="code-zone">
+    <h3>Code Control Panel:</h3>
+    <div class="code-editor">
+        <span class="comment">// Task: change the value of e2 to the target square by clicking on it</span>
+        <div id="user-code-preview">pawn = "<span id="current-pos">e2</span>";</div>
+    </div>
+    <button id="run-btn" class="btn-primary">
+        <i class="fas fa-play"></i> Run Move (Run Code)
+    </button>
+</div>
+            <div id="feedback" class="feedback-msg hidden"></div>
+        </section>
+
+        <section class="board-panel">
+    <div class="chess-board" id="board">
+        </div>
+</section>
+    </main>
+
+    <footer class="main-footer">
+        <p>All rights reserved &copy; 2026 - ChessCoding</p>
+    </footer>
+
+    <script src="js/levels.js" defer></script>
+    <script src="js/engine.js" defer></script>
+    <script src="js/app.js" defer></script>
+</body>
+</html>
